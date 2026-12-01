@@ -1,3 +1,4 @@
+
 /* General Settings */
 * {
     margin: 0;
@@ -212,7 +213,7 @@ footer {
     }
 
     #services h2 {
-        font-size: 25px;
+        font-size: 25px;  
     }
 
     .services {
@@ -229,7 +230,7 @@ footer {
         height: 200px;
     }
 
-    
+
 /* FAQ Section */
 #faq {
     padding: 50px 20px;
@@ -256,7 +257,7 @@ footer {
     margin-bottom: 10px;
 }
 
-    
+
 /* FAQ Section */
 #faq {
     padding: 60px 20px;
@@ -322,17 +323,18 @@ footer {
 
 
 /* FAQ Alignment Fix */
+ 
 #faq {
     width: 100%;
     padding: 50px 20px;
     text-align: center;
-    background-color: #f4f7ff;
+    background: #f4f7ff;
 }
 
 #faq h2 {
     text-align: center;
-    margin-bottom: 30px;
     color: #163f68;
+    margin-bottom: 30px;
 }
 
 .faq-box {
@@ -347,12 +349,13 @@ footer {
 }
 
 .faq-box h3 {
-    margin-bottom: 10px;
     color: #163f68;
+    margin-bottom: 10px;
 }
 
 .faq-box p {
     line-height: 1.7;
+    color: #555;
 }
 
 /* Contact Alignment */
