@@ -256,4 +256,68 @@ footer {
     margin-bottom: 10px;
 }
 
+    
+/* FAQ Section */
+#faq {
+    padding: 60px 20px;
+    text-align: center;
+    background: #f4f7ff;
+}
+
+#faq h2 {
+    color: #163f68;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.faq-box {
+    background: white;
+    max-width: 850px;
+    margin: 15px auto;
+    padding: 22px;
+    border-radius: 12px;
+    text-align: left;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.faq-box h3 {
+    color: #163f68;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.faq-box p {
+    color: #555;
+}
+
+/* Contact Section */
+#contact {
+    padding: 60px 20px;
+    text-align: center;
+    background: white;
+}
+
+#contact h2 {
+    color: #163f68;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+#contact p {
+    margin: 12px 0;
+    font-size: 17px;
+}
+
+/* Mobile */
+@media(max-width: 600px) {
+    .faq-box {
+        width: 95%;
+    }
+
+    #faq h2,
+    #contact h2 {
+        font-size: 25px;
+    }
+}
+
 }
